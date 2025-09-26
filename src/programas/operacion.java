@@ -16,6 +16,7 @@ public class operacion {
         //operaciones
         suma= n1+n2;
         promedio=suma/2;
+        //prueba de cambio
         
         System.out.println("La suma de ambos numeros es: "+suma);
         System.out.println("El promedio es: "+promedio);
